@@ -1,0 +1,9 @@
+{
+  "appId": "com.win11react.app",
+  "appName": "Win11 React",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
